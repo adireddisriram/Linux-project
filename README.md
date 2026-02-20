@@ -7,7 +7,7 @@ A structured project written in shell scripting which gives detailed information
 # Linux PDI - Performance PID Monitor Script
 # Monitors CPU, Memory and Process Information
                                                                                                                                                                   
-                                                       echo "    LINUX PERFORMANCE PID MONITOR     "
+                                         echo "    LINUX PERFORMANCE PID MONITOR     "
 
 
 while true
